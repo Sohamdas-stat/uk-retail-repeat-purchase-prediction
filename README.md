@@ -6,9 +6,9 @@
 
 ## Results
 
-Of the 486 test customers, 220 returned within 90 days. Both neural networks classified **292 of 486 customers correctly (60.08%)** at the training return rate cutoff. The larger network had the highest observed ROC-AUC at **0.604**. A rule that predicted no returns would have classified 266 customers correctly (54.73%).
+Of the 486 test customers, 220 returned within 90 days. The **1-layer NeuralNet** and **2-layer NeuralNet** each classified **292 of 486 customers correctly (60.08%)** at the training return rate cutoff. The **2-layer NeuralNet** had the highest observed ROC-AUC at **0.604**. A rule that predicted no returns would have classified 266 customers correctly (54.73%).
 
-![Test accuracy and ROC-AUC for seven models and a constant baseline at three probability thresholds](results/test_comparison_180.png)
+![Test accuracy and ROC-AUC for seven models and a constant baseline at three probability thresholds](results/method_comparison_180.png)
 
 The models show modest discrimination. The larger network ranked customers slightly better than hierarchical logistic regression, but the observed difference is too small to establish a reliable advantage. The test period informed several earlier modelling choices, so these results are exploratory. A later, untouched cohort would be needed to estimate performance independently.
 
@@ -49,7 +49,7 @@ Check that the workbook is at `data/raw/online_retail_II.xlsx`. Choose **Retail 
 | 2 | [Explore the data](notebooks/retail_02_visualization.ipynb) | Compare countries, UK sales, prices and cohort sizes |
 | 3 | [Frequentist methods](notebooks/retail_03_frequentist.ipynb) | Fit logistic regression and XGBoost |
 | 4 | [Bayesian methods](notebooks/retail_04_bayesian.ipynb) | Fit logistic regression with and without monthly random intercepts and assess prior sensitivity |
-| 5 | [Neural networks](notebooks/retail_05_neural_net.ipynb) | Compare 3 → 8 → 1 and 3 → 8 → 4 → 1 networks using three seeds and 20% dropout in the larger model |
+| 5 | [Neural networks](notebooks/retail_05_neural_net.ipynb) | Compare the 1-layer NeuralNet (3 → 8 → 1) and 2-layer NeuralNet (3 → 8 → 4 → 1) using three seeds and 20% dropout in the second model |
 | 6 | [Bayesian additive regression trees](scripts/fit_bart.py) | Fit four probit BART chains and check sampling diagnostics |
 | 7 | [Compare methods](notebooks/method_comparison.ipynb) | Verify customer alignment and produce the final table |
 
