@@ -1,0 +1,16 @@
+data/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.log
+*.pt
+*.npz
+*.xlsx
+*.zip
+*.csv
+!results/test_comparison_180.csv
